@@ -1,23 +1,19 @@
-Q.1)	What kind of information sources are to be searched?
+Q.1)  What kind of information sources are to be searched?
 Answer: Browse through the internet, go through related YouTube video's, textbooks, acquire information from people who have worked on the related topic.
 
 Q.2)	What are the existing solutions to the problem?
-Answer: There are various clay ball, dough ball, seed ball making machines in the market. But we are looking forward to create a simplified version which is also cheap.There is also a manual method of preparing dough balls.
+Answer: There are various padad making machines in the market. But we are looking forward to create a simplified version which is also cheap.There is also a manual method of preparing padads.
 
 Q.3)	Have you gone through any DIY projects?
 Answer:
+1)https://youtu.be/uVSYbm5EO14
+2)https://youtu.be/_pjfl_Fq45E
+3)https://youtu.be/Gdt4MheiRRE
+4)https://youtu.be/8ULhFQ0UY4Y
+5)https://youtu.be/A2Ai4cQyIkE
 
-https://permies.com/mobile/t/8355/Seedball-machines 
-https://permaculturenews.org/2014/06/18/making-seedballs-ancient-method-till-agriculture/
-http://www.qualimark.in/product/khakhra-making-machine/dough-ball-making-machine/
- https://youtu.be/KNRLoeVzvd0
-https://youtu.be/6A90XjODpTE
-https://youtu.be/MmkxRspZlXQ
 
-Q.4)
-Scoop- to shape the cut pieces of the dough to round balls.
-Sharp instrument- to cut the dough into pieces.
-Slider (semi-circular pipe) -sliding the dough pieces to the scoop.
+Q.4)4.	What all components & sub-components do you feel are needed for your project? List out each component with details you have found out ?
 
 Q.5)
 
@@ -35,7 +31,6 @@ Q.6)
 Q.8)
 ₹3,500-₹4,000
 
-The client wants a semi-automatic Dough ball making machine which is medium in size which makes medium sized balls.The machine should be hygienic and of low maintenance.
-   The machine should be able to make at least two balls per minute.The weight of the machine should be less than 6kg and the cost should not exceed Rs 35,000 and it should work for 3 hours continuously.
-   The machine should cut the prepared dough every 10 seconds and slide to the area where it will be pressed into balls . 
+
+
 
