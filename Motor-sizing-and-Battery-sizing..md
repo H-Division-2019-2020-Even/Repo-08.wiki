@@ -22,6 +22,9 @@ therefore T=   8 kg cm * 1.5
 HERE A DC MOTOR OF  10  rpm IS TO BE USED.
 
 
+
+
+
 DC MOTOR FOR CONVEYOR BELT:
 
 
@@ -41,6 +44,12 @@ therefore T= 2.5   kg cm * 1.5
 
 
 HERE A DC MOTOR OF   30  rpm IS TO BE USED
+
+
+
+
+
+
 
 
 Battery sizing:
